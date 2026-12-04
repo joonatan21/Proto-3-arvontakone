@@ -8,3 +8,4 @@ Erityisvaatimukset:
 
 Animaatioita
 Hakutoiminto
+https://discord.gg/DnUAS3HCr
